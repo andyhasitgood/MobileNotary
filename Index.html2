@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arnaldo Martinez Mobile Notary Services</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; color: #333; }
+    header, footer { background: #003366; color: #fff; text-align: center; padding: 1rem 0; }
+    main { padding: 2rem; max-width: 800px; margin: auto; background: #fff; }
+    h1, h2 { color: #003366; }
+    select, input, button, textarea { padding: 0.5rem; margin: 0.5rem 0; width: 100%; max-width: 400px; }
+    .price-display { margin-top: 1rem; font-size: 1.2rem; font-weight: bold; }
+    section { margin-bottom: 2rem; }
+    form { border: 1px solid #ccc; padding: 1rem; border-radius: 5px; background: #fafafa; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Arnaldo Martinez Mobile Notary Services</h1>
+    <p>Serving New Jersey | Reliable & Convenient</p>
+  </header>
+  
+  <main>
+    <section>
+      <h2>Hours of Operation</h2>
+      <ul>
+        <li>Monday – Friday: 5:00 PM – 10:00 PM</li>
+        <li>Saturday: 10:00 AM – 5:00 PM</li>
+        <li>Sunday: 9:00 AM – 5:00 PM</li>
+      </ul>
+    </section>
+
+    <
